@@ -121,6 +121,14 @@ body.active2.right p{
 
 .display{
     width: 450px;
+
+   @media (max-width: 1200px) {
+    width: 350px;
+  }
+
+  @media (max-width: 768px) {
+    width: 90%;
+  }
 }
 
 #display{
@@ -134,6 +142,14 @@ body.active2.right p{
     outline: none;
     border-radius: 7px;
     background-color: hsl(224, 36%, 15%);
+
+    @media (max-width: 768px) {
+    font-size: 24px;
+  }
+
+  @media (max-width: 480px) {
+    font-size: 20px;
+  }
 }
 
 body.active1 #display {
@@ -156,6 +172,21 @@ button {
     border-radius: 5px;
     margin: 10px;
     box-shadow: 0 3px 0 0 hsl(28, 16%, 65%);
+
+    @media (max-width: 1200px) {
+      width: 70px;
+      font-size: 28px;
+    }
+
+    @media (max-width: 768px) {
+      width: calc(25% - 20px);
+      font-size: 20px;
+    }
+
+    @media (max-width: 480px) {
+      font-size: 18px;
+      padding: 10px;
+    }
 }
 
 body.active1 button {
@@ -175,6 +206,14 @@ body.active2 button {
     padding: 8px 0;
     border-radius: 7px;
     background-color: hsl(224, 36%, 15%);
+
+    @media (max-width: 1200px) {
+    width: 350px;
+  }
+
+  @media (max-width: 768px) {
+    width: 90%;
+  }
 }
 
 body.active1 .btn {
@@ -201,8 +240,12 @@ body.active2 .reset, body.active2 .del {
     width: 200px;
     color: #fff;
     font-size: 16px;
-}
 
+    @media (max-width: 768px) {
+      width: calc(50% - 20px);
+    }
+}
+w
 .equal {
     background-color: hsl(6, 63%, 50%);
     box-shadow: 0 3px 0 0 hsl(6, 70%, 34%);
